@@ -1,0 +1,29 @@
+# Step Visibility: Controls who can see the player's steps
+#   EVERYONE - All players can see the entity
+#   OWNER_ONLY - Only the player who left the step can see the entity
+#   EVERYONE_EXCEPT_OWNER - All players see the step except the one who left it
+stepVisibility: EVERYONE
+
+# Resource Pack: Link to the resource pack used to display steps
+#   Must be in .zip format and accessible via a direct link
+resourcePackLink: "https://www.dropbox.com/scl/fi/nxq2aefr4zk1fnk9b9b2l/Step-RP.zip?rlkey=sjqszylbl70d2tlxo0qbbrq5d&st=21t44vxx&dl=1"
+
+# Font: Symbol or string used to display the step
+#   Any Unicode symbol can be used, for example ✪
+font: "✪"
+
+# Random Offset: Random offset of the step along X/Y/Z for a natural effect
+#   A value between 0 and 1 is recommended
+randomOffset: 0.256
+
+# Base Step: The base height at which the step will be displayed
+#   For example, 0.24 blocks above the surface
+baseStep: 0.24
+
+# Removal Time: The lifetime of the step in ticks
+#   20 ticks = 1 second, so 300 ticks = 15 seconds
+removalTime: 300
+
+# Min Step Block Interval: Minimum distance between two steps (in blocks)
+#   Used to prevent steps from overlapping
+minStepBlockInterval: 0.9

@@ -1,0 +1,7 @@
+name: PlayerTrail
+version: '1.3'
+main: me.eXo8_.playertrail.PlayerTrail
+api-version: '1.21'
+load: STARTUP
+authors: [ eXo8_ ]
+website: https://modrinth.com/user/eXo8_
