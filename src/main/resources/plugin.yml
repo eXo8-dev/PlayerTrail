@@ -5,3 +5,14 @@ api-version: '1.21'
 load: STARTUP
 authors: [ eXo8_ ]
 website: https://modrinth.com/user/eXo8_
+
+commands:
+  playertrail:
+    aliases:
+      - pt
+    usage: /pt reload
+    permission: "playertrail.reload"
+
+permissions:
+  playertrail.reload:
+    default: op
