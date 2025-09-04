@@ -14,4 +14,4 @@
     RP servers
     Simply add atmosphere!
 
-Download Link: https://modrinth.com/plugin/player-steps](https://modrinth.com/plugin/player-trail
+Download Link: https://modrinth.com/plugin/player-trail/
