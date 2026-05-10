@@ -74,10 +74,18 @@ public class PlayerTrailListener implements Listener
 
     private boolean hasNearbyTrail(Location loc) {
         double radius = PlayerTrail.getConfiguration().getMinStepBlockInterval();
+        double radiusSquared = radius * radius;
 
-        for (Trail trail : TrailManager.getEntities())
-            if (trail.getTextDisplay().getLocation().distance(loc) <= radius)
-                return true;
+        for (Trail trail : TrailManager.getEntities()) {
+            Location trailLoc = trail.getTextDisplay().getLocation();
+
+            if (trailLoc.getWorld() != null && trailLoc.getWorld().equals(loc.getWorld())) {
+
+                if (trailLoc.distanceSquared(loc) <= radiusSquared) {
+                    return true;
+                }
+            }
+        }
 
         return false;
     }
